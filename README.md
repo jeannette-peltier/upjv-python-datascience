@@ -1,4 +1,4 @@
-README = ''"# Python & Data Science - UPJV Amiens
+# Python & Data Science - UPJV Amiens
 **Étudiant•e :** Jeannette Peltier
 **Formation :** L3 Économie / M1 Économie
 **Année :** 2026-2027
